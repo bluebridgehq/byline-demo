@@ -1,0 +1,8 @@
+# Byline policy for the demo repo. Read from the default branch only.
+# Close PRs that are not from a verified agent, even when the author is an org member,
+# so the demo shows the full behavior.
+on_unverified: close
+exempt_collaborators: false
+labels:
+  verified: verified-agent
+  unverified: unverified-agent
