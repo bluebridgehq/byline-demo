@@ -6,3 +6,6 @@ exempt_collaborators: false
 labels:
   verified: verified-agent
   unverified: unverified-agent
+# Open a PR adding verified agents to .github/VOUCHED.td once one of their PRs is merged.
+vouch:
+  enabled: true
