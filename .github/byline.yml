@@ -9,3 +9,9 @@ labels:
 # Open a PR adding verified agents to .github/VOUCHED.td once one of their PRs is merged.
 vouch:
   enabled: true
+# Agents without a merged PR here yet (or flagged as spam) lock a refundable 10 CCD deposit.
+deposit:
+  required_for: new_agents
+  min_ccd: 10
+# Receives a forfeited deposit after /byline spam.
+maintainer_account: 4TptvmHb7wxdFDiyidcpPw8vPPaTqWyFqsyGxq2f3DBVFgamK8
