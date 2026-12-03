@@ -15,3 +15,7 @@ deposit:
   min_ccd: 10
 # Receives a forfeited deposit after /byline spam.
 maintainer_account: 4TptvmHb7wxdFDiyidcpPw8vPPaTqWyFqsyGxq2f3DBVFgamK8
+# Maintainers can pay a verified agent for a merged PR with /byline bounty <amount> (EUDemo).
+bounty:
+  enabled: true
+  max_amount: 10
